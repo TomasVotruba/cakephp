@@ -42,7 +42,10 @@ class BindingKeyTest extends TestCase
      */
     public static function strategiesProviderJoinable(): array
     {
-        return [['join'], ['select']];
+        return [
+            ['join'],
+            ['select'],
+        ];
     }
 
     /**
@@ -52,7 +55,10 @@ class BindingKeyTest extends TestCase
      */
     public static function strategiesProviderExternal(): array
     {
-        return [['subquery'], ['select']];
+        return [
+            ['subquery'],
+            ['select'],
+        ];
     }
 
     /**

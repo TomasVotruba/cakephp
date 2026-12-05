@@ -434,7 +434,7 @@ class TableSchemaTest extends TestCase
         $this->assertEquals('age > 19', $check['expression']);
 
         $check = $table->constraint('age_check');
-        assert($check instanceof CheckConstraint);
+        $this->assertInstanceOf(CheckConstraint::class, $check);
         $this->assertEquals('age_check', $check->getName());
         $this->assertEquals('age > 19', $check->getExpression());
     }

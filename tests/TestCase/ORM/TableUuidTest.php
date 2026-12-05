@@ -52,7 +52,10 @@ class TableUuidTest extends TestCase
      */
     public static function uuidTableProvider(): array
     {
-        return [['uuid_items'], ['binary_uuid_items']];
+        return [
+            ['uuid_items'],
+            ['binary_uuid_items'],
+        ];
     }
 
     /**

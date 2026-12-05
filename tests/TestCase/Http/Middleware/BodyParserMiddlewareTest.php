@@ -52,7 +52,10 @@ class BodyParserMiddlewareTest extends TestCase
     public static function httpMethodProvider(): array
     {
         return [
-            ['PATCH'], ['PUT'], ['POST'], ['DELETE'],
+            ['PATCH'],
+            ['PUT'],
+            ['POST'],
+            ['DELETE'],
         ];
     }
 

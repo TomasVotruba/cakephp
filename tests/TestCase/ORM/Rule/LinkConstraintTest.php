@@ -75,7 +75,12 @@ class LinkConstraintTest extends TestCase
      */
     public static function invalidConstructorArgumentOneDataProvider(): array
     {
-        return [[null, 'null'], [1, 'int'], [[], 'array'], [new stdClass(), 'stdClass']];
+        return [
+            [null, 'null'],
+            [1, 'int'],
+            [[], 'array'],
+            [new stdClass(), 'stdClass'],
+        ];
     }
 
     /**

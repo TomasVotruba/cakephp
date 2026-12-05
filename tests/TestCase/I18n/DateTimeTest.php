@@ -470,20 +470,20 @@ class DateTimeTest extends TestCase
     public function testListTimezones(): void
     {
         $return = DateTime::listTimezones();
-        $this->assertTrue(isset($return['Asia']['Asia/Bangkok']));
+        $this->assertArrayHasKey('Asia/Bangkok', $return['Asia']);
         $this->assertSame('Bangkok', $return['Asia']['Asia/Bangkok']);
-        $this->assertTrue(isset($return['America']['America/Argentina/Buenos_Aires']));
+        $this->assertArrayHasKey('America/Argentina/Buenos_Aires', $return['America']);
         $this->assertSame('Argentina/Buenos_Aires', $return['America']['America/Argentina/Buenos_Aires']);
-        $this->assertTrue(isset($return['UTC']['UTC']));
+        $this->assertArrayHasKey('UTC', $return['UTC']);
         $this->assertArrayNotHasKey('Cuba', $return);
         $this->assertArrayNotHasKey('US', $return);
 
         $return = DateTime::listTimezones('#^Asia/#');
-        $this->assertTrue(isset($return['Asia']['Asia/Bangkok']));
+        $this->assertArrayHasKey('Asia/Bangkok', $return['Asia']);
         $this->assertArrayNotHasKey('Pacific', $return);
 
         $return = DateTime::listTimezones(null, null, ['abbr' => true]);
-        $this->assertTrue(isset($return['Asia']['Asia/Jakarta']));
+        $this->assertArrayHasKey('Asia/Jakarta', $return['Asia']);
         $this->assertSame('Jakarta - WIB', $return['Asia']['Asia/Jakarta']);
         $this->assertSame('Regina - CST', $return['America']['America/Regina']);
 
@@ -500,7 +500,7 @@ class DateTimeTest extends TestCase
         $this->assertArrayHasKey('Pacific/Tahiti', $return);
 
         $return = DateTime::listTimezones(DateTimeZone::ASIA);
-        $this->assertTrue(isset($return['Asia']['Asia/Bangkok']));
+        $this->assertArrayHasKey('Asia/Bangkok', $return['Asia']);
         $this->assertArrayNotHasKey('Pacific', $return);
 
         $return = DateTime::listTimezones(DateTimeZone::PER_COUNTRY, 'US', false);

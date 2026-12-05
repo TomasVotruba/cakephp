@@ -1834,7 +1834,7 @@ class ServerRequestTest extends TestCase
         $this->assertNotSame($updated, $request);
         $this->assertSame('value', $request->getData('Model.field'), 'Original request should not change.');
         $this->assertNull($updated->getData('Model.field'), 'data removed from updated request');
-        $this->assertFalse(isset($updated->getData()['Model']['field']), 'data removed from updated request');
+        $this->assertArrayNotHasKey('field', $updated->getData()['Model'], 'data removed from updated request');
     }
 
     /**

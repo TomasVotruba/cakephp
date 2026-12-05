@@ -68,7 +68,10 @@ class CompositeKeysTest extends TestCase
      */
     public static function strategiesProviderHasOne(): array
     {
-        return [['join'], ['select']];
+        return [
+            ['join'],
+            ['select'],
+        ];
     }
 
     /**
@@ -78,7 +81,10 @@ class CompositeKeysTest extends TestCase
      */
     public static function strategiesProviderHasMany(): array
     {
-        return [['subquery'], ['select']];
+        return [
+            ['subquery'],
+            ['select'],
+        ];
     }
 
     /**
@@ -88,7 +94,10 @@ class CompositeKeysTest extends TestCase
      */
     public static function strategiesProviderBelongsTo(): array
     {
-        return [['join'], ['select']];
+        return [
+            ['join'],
+            ['select'],
+        ];
     }
 
     /**
@@ -98,7 +107,10 @@ class CompositeKeysTest extends TestCase
      */
     public static function strategiesProviderBelongsToMany(): array
     {
-        return [['subquery'], ['select']];
+        return [
+            ['subquery'],
+            ['select'],
+        ];
     }
 
     /**

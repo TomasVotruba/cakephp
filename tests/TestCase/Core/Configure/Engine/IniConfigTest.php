@@ -68,7 +68,7 @@ class IniConfigTest extends TestCase
         $config = $engine->read('acl');
 
         $this->assertArrayHasKey('admin', $config);
-        $this->assertTrue(isset($config['paul']['groups']));
+        $this->assertArrayHasKey('groups', $config['paul']);
         $this->assertSame('ads', $config['admin']['deny']);
     }
 
@@ -120,11 +120,11 @@ class IniConfigTest extends TestCase
         $engine = new IniConfig($this->path);
         $config = $engine->read('nested');
 
-        $this->assertTrue(isset($config['database']['db']['username']));
+        $this->assertArrayHasKey('username', $config['database']['db']);
         $this->assertSame('mark', $config['database']['db']['username']);
         $this->assertSame('3', $config['nesting']['one']['two']['three']);
         $this->assertArrayNotHasKey('database.db.username', $config);
-        $this->assertFalse(isset($config['database']['db.username']));
+        $this->assertArrayNotHasKey('db.username', $config['database']);
     }
 
     /**
@@ -196,10 +196,10 @@ class IniConfigTest extends TestCase
         $engine = new IniConfig($this->path);
         $result = $engine->read('TestPlugin.nested');
 
-        $this->assertTrue(isset($result['database']['db']['username']));
+        $this->assertArrayHasKey('username', $result['database']['db']);
         $this->assertSame('bar', $result['database']['db']['username']);
         $this->assertArrayNotHasKey('database.db.username', $result);
-        $this->assertFalse(isset($result['database']['db.username']));
+        $this->assertArrayNotHasKey('db.username', $result['database']);
 
         $result = $engine->read('TestPlugin.nested');
         $this->assertSame('foo', $result['database']['db']['password']);

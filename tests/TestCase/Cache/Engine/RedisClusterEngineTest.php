@@ -39,7 +39,10 @@ class RedisClusterEngineTest extends TestCase
             $nodes = array_map(function (string $node) {
                 [$host, $port] = explode(':', $node);
 
-                return ['host' => $host, 'port' => (int)$port];
+                return [
+                    'host' => $host,
+                    'port' => (int)$port,
+                ];
             }, $this->redisClusterNodes());
 
             foreach ($nodes as $node) {

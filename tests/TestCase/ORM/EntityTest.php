@@ -1623,7 +1623,10 @@ class EntityTest extends TestCase
      */
     public function emptyNamesProvider(): array
     {
-        return [[''], [null]];
+        return [
+            [''],
+            [null],
+        ];
     }
 
     /**

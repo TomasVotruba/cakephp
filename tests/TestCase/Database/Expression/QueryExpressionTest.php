@@ -199,8 +199,20 @@ class QueryExpressionTest extends TestCase
     public static function methodsProvider(): array
     {
         return [
-            ['eq'], ['notEq'], ['gt'], ['lt'], ['gte'], ['lte'], ['like'],
-            ['notLike'], ['in'], ['notIn'], ['inOrNull'], ['notInOrNull'], ['isDistinctFrom'], ['isNotDistinctFrom'],
+            ['eq'],
+            ['notEq'],
+            ['gt'],
+            ['lt'],
+            ['gte'],
+            ['lte'],
+            ['like'],
+            ['notLike'],
+            ['in'],
+            ['notIn'],
+            ['inOrNull'],
+            ['notInOrNull'],
+            ['isDistinctFrom'],
+            ['isNotDistinctFrom'],
         ];
     }
 
