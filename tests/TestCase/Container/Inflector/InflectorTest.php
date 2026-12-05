@@ -25,7 +25,7 @@ class InflectorTest extends TestCase
 
         $methods = (new ReflectionClass($inflector))->getProperty('methods');
 
-        self::assertSame($methods->getValue($inflector), [
+        $this->assertSame($methods->getValue($inflector), [
             'method1' => ['arg1'],
             'method2' => ['arg1'],
             'method3' => ['arg1'],
@@ -46,7 +46,7 @@ class InflectorTest extends TestCase
 
         $properties = (new ReflectionClass($inflector))->getProperty('properties');
 
-        self::assertSame($properties->getValue($inflector), [
+        $this->assertSame($properties->getValue($inflector), [
             'property1' => 'value',
             'property2' => 'value',
             'property3' => 'value',
@@ -72,7 +72,7 @@ class InflectorTest extends TestCase
 
         $inflector->inflect($foo);
 
-        self::assertSame($bar, $foo->bar);
+        $this->assertSame($bar, $foo->bar);
     }
 
     public function testInflectorInflectsWithMethodCall(): void
@@ -97,7 +97,7 @@ class InflectorTest extends TestCase
         };
 
         $inflector->inflect($foo);
-        self::assertSame($bar, $foo->bar);
+        $this->assertSame($bar, $foo->bar);
     }
 
     public function testInflectorInflectsWithCallback(): void
@@ -118,6 +118,6 @@ class InflectorTest extends TestCase
         });
 
         $inflector->inflect($foo);
-        self::assertSame($bar, $foo->bar);
+        $this->assertSame($bar, $foo->bar);
     }
 }
