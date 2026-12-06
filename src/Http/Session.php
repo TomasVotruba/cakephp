@@ -42,29 +42,21 @@ class Session
 {
     /**
      * The Session handler instance used as an engine for persisting the session data.
-     *
-     * @var \SessionHandlerInterface|null
      */
     protected ?SessionHandlerInterface $_engine = null;
 
     /**
      * Indicates whether the sessions has already started
-     *
-     * @var bool
      */
     protected bool $_started = false;
 
     /**
      * The time in seconds the session will be valid for
-     *
-     * @var int
      */
     protected int $_lifetime = 0;
 
     /**
      * Whether this session is running under a CLI environment
-     *
-     * @var bool
      */
     protected bool $_isCLI = false;
 

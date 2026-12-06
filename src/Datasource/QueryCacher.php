@@ -31,15 +31,11 @@ class QueryCacher
 {
     /**
      * The key or function to generate a key.
-     *
-     * @var \Closure|string
      */
     protected Closure|string $_key;
 
     /**
      * Config for cache engine.
-     *
-     * @var \Psr\SimpleCache\CacheInterface|string
      */
     protected CacheInterface|string $_config;
 

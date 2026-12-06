@@ -30,8 +30,6 @@ trait ViewVarsTrait
 {
     /**
      * The view builder instance being used.
-     *
-     * @var \Cake\View\ViewBuilder|null
      */
     protected ?ViewBuilder $_viewBuilder = null;
 

@@ -74,7 +74,6 @@ return RectorConfig::configure()
             __DIR__ . '/tests/TestCase/Database/Expression/QueryExpressionTest.php',
         ],
         \Rector\DeadCode\Rector\Node\RemoveNonExistingVarAnnotationRector::class,
-        \Rector\DeadCode\Rector\Property\RemoveUselessVarTagRector::class,
         \Rector\Php56\Rector\FuncCall\PowToExpRector::class,
         \Rector\Php73\Rector\FuncCall\ArrayKeyFirstLastRector::class,
         \Rector\Php73\Rector\FuncCall\SetCookieRector::class,

@@ -40,8 +40,6 @@ class ClosureDecoratorMiddleware implements MiddlewareInterface
 {
     /**
      * A Closure.
-     *
-     * @var \Closure
      */
     protected Closure $callable;
 

@@ -41,8 +41,6 @@ class SelectQuery extends Query implements IteratorAggregate
 {
     /**
      * Type of this query.
-     *
-     * @var string
      */
     protected string $_type = self::TYPE_SELECT;
 
@@ -84,30 +82,22 @@ class SelectQuery extends Query implements IteratorAggregate
 
     /**
      * Result set from executed SELECT query.
-     *
-     * @var iterable|null
      */
     protected ?iterable $_results = null;
 
     /**
      * Boolean for tracking whether buffered results
      * are enabled.
-     *
-     * @var bool
      */
     protected bool $bufferedResults = true;
 
     /**
      * The Type map for fields in the select clause
-     *
-     * @var \Cake\Database\TypeMap|null
      */
     protected ?TypeMap $_selectTypeMap = null;
 
     /**
      * Tracking flag to disable casting
-     *
-     * @var bool
      */
     protected bool $typeCastEnabled = true;
 

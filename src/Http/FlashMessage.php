@@ -42,9 +42,6 @@ class FlashMessage
         'duplicate' => true,
     ];
 
-    /**
-     * @var \Cake\Http\Session
-     */
     protected Session $session;
 
     /**

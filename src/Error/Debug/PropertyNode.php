@@ -21,19 +21,10 @@ namespace Cake\Error\Debug;
  */
 class PropertyNode implements NodeInterface
 {
-    /**
-     * @var string
-     */
     private string $name;
 
-    /**
-     * @var string|null
-     */
     private ?string $visibility = null;
 
-    /**
-     * @var \Cake\Error\Debug\NodeInterface
-     */
     private NodeInterface $value;
 
     /**

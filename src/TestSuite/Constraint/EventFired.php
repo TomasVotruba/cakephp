@@ -28,8 +28,6 @@ class EventFired extends Constraint
 {
     /**
      * Array of fired events
-     *
-     * @var \Cake\Event\EventManager
      */
     protected EventManager $_eventManager;
 

@@ -32,29 +32,21 @@ class EventManager implements EventManagerInterface
 {
     /**
      * The default priority queue value for new, attached listeners
-     *
-     * @var int
      */
     public static int $defaultPriority = 10;
 
     /**
      * The globally available instance, used for dispatching events attached from any scope
-     *
-     * @var \Cake\Event\EventManager|null
      */
     protected static ?EventManager $_generalManager = null;
 
     /**
      * List of listener callbacks associated to
-     *
-     * @var array
      */
     protected array $_listeners = [];
 
     /**
      * Internal flag to distinguish a common manager from the singleton
-     *
-     * @var bool
      */
     protected bool $_isGlobal = false;
 
@@ -67,8 +59,6 @@ class EventManager implements EventManagerInterface
 
     /**
      * Enables automatic adding of events to the event list object if it is present.
-     *
-     * @var bool
      */
     protected bool $_trackEvents = false;
 

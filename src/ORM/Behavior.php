@@ -118,8 +118,6 @@ class Behavior implements EventListenerInterface
 
     /**
      * Table instance.
-     *
-     * @var \Cake\ORM\Table
      */
     protected Table $_table;
 

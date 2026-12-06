@@ -30,8 +30,6 @@ class BasicWidget implements WidgetInterface
 {
     /**
      * StringTemplate instance.
-     *
-     * @var \Cake\View\StringTemplate
      */
     protected StringTemplate $_templates;
 

@@ -65,8 +65,6 @@ class Component implements EventListenerInterface
 
     /**
      * Component registry class used to lazy load components.
-     *
-     * @var \Cake\Controller\ComponentRegistry
      */
     protected ComponentRegistry $_registry;
 

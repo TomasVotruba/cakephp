@@ -27,15 +27,10 @@ use Cake\Database\Type\OptionalConvertInterface;
  */
 class FieldTypeConverter
 {
-    /**
-     * @var \Cake\Database\Driver
-     */
     protected Driver $driver;
 
     /**
      * Maps type names to conversion settings.
-     *
-     * @var array
      */
     protected array $conversions = [];
 

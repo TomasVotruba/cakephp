@@ -86,36 +86,26 @@ class Response extends Message implements ResponseInterface
 
     /**
      * The status code of the response.
-     *
-     * @var int
      */
     protected int $code = 0;
 
     /**
      * Cookie Collection instance
-     *
-     * @var \Cake\Http\Cookie\CookieCollection|null
      */
     protected ?CookieCollection $cookies = null;
 
     /**
      * The reason phrase for the status code
-     *
-     * @var string
      */
     protected string $reasonPhrase = '';
 
     /**
      * Cached decoded XML data.
-     *
-     * @var \SimpleXMLElement|null
      */
     protected ?SimpleXMLElement $_xml = null;
 
     /**
      * Cached decoded JSON data.
-     *
-     * @var mixed
      */
     protected mixed $_json = null;
 

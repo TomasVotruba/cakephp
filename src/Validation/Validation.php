@@ -133,8 +133,6 @@ class Validation
     /**
      * Holds an array of errors messages set in this class.
      * These are used for debugging purposes
-     *
-     * @var array
      */
     public static array $errors = [];
 
@@ -903,7 +901,6 @@ class Validation
         try {
             $reflectionEnum = new ReflectionEnum($enumClassName);
 
-            /** @var \ReflectionNamedType|null $reflectionBackingType */
             $reflectionBackingType = $reflectionEnum->getBackingType();
             if ($reflectionBackingType) {
                 if (method_exists($reflectionBackingType, 'getName')) {

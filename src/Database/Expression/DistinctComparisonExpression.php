@@ -27,8 +27,6 @@ class DistinctComparisonExpression extends ComparisonExpression
 {
     /**
      * Whether to wrap the expression in `NOT (...)`
-     *
-     * @var bool
      */
     protected bool $isNot = false;
 
@@ -66,7 +64,6 @@ class DistinctComparisonExpression extends ComparisonExpression
             [$template, $value] = $this->_stringExpression($binder);
         }
 
-        /** @var string $field */
         $sql = sprintf($template, $field, $this->_operator, $value);
 
         return $this->isNot ? "NOT ({$sql})" : $sql;

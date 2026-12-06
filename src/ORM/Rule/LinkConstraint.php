@@ -43,15 +43,11 @@ class LinkConstraint
 
     /**
      * The association that should be checked.
-     *
-     * @var \Cake\ORM\Association|string
      */
     protected Association|string $_association;
 
     /**
      * The link status that is required to be present in order for the check to succeed.
-     *
-     * @var string
      */
     protected string $_requiredLinkState;
 

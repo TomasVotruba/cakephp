@@ -54,8 +54,6 @@ class ReconnectStrategy implements RetryStrategyInterface
 
     /**
      * The connection to check for validity
-     *
-     * @var \Cake\Database\Connection
      */
     protected Connection $connection;
 

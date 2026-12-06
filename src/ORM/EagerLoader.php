@@ -81,8 +81,6 @@ class EagerLoader
 
     /**
      * Another EagerLoader instance that will be used for 'matching' associations.
-     *
-     * @var \Cake\ORM\EagerLoader|null
      */
     protected ?EagerLoader $_matching = null;
 
@@ -97,8 +95,6 @@ class EagerLoader
     /**
      * Controls whether fields from associated tables will be eagerly loaded.
      * When set to false, no fields will be loaded from associations.
-     *
-     * @var bool
      */
     protected bool $_autoFields = true;
 

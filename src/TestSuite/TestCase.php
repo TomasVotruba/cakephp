@@ -62,22 +62,15 @@ abstract class TestCase extends BaseTestCase
      */
     protected array $fixtures = [];
 
-    /**
-     * @var \Cake\TestSuite\Fixture\FixtureStrategyInterface|null
-     */
     protected ?FixtureStrategyInterface $fixtureStrategy = null;
 
     /**
      * Configure values to restore at end of test.
-     *
-     * @var array
      */
     protected array $_configure = [];
 
     /**
      * Plugins to be loaded after app instance is created ContainerStubTrait::creatApp()
-     *
-     * @var array
      */
     protected array $appPluginsToLoad = [];
 
@@ -88,9 +81,6 @@ abstract class TestCase extends BaseTestCase
      */
     private array $pluginsBeforeTest = [];
 
-    /**
-     * @var \Cake\Error\PhpError|null
-     */
     private ?PhpError $_capturedError = null;
 
     /**

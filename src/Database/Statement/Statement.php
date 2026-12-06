@@ -36,9 +36,6 @@ class Statement implements StatementInterface
         self::FETCH_TYPE_OBJ => PDO::FETCH_OBJ,
     ];
 
-    /**
-     * @var \Cake\Database\Driver
-     */
     protected Driver $_driver;
 
     /**

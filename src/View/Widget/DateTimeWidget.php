@@ -38,8 +38,6 @@ class DateTimeWidget extends BasicWidget
 {
     /**
      * Template instance.
-     *
-     * @var \Cake\View\StringTemplate
      */
     protected StringTemplate $_templates;
 

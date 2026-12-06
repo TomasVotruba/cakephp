@@ -38,8 +38,6 @@ abstract class Helper
 
     /**
      * ConsoleIo instance.
-     *
-     * @var \Cake\Console\ConsoleIo
      */
     protected ConsoleIo $_io;
 

@@ -59,52 +59,38 @@ class BelongsToMany extends Association
 
     /**
      * The type of join to be used when adding the association to a query
-     *
-     * @var string
      */
     protected string $_joinType = SelectQuery::JOIN_TYPE_INNER;
 
     /**
      * The strategy name to be used to fetch associated records.
-     *
-     * @var string
      */
     protected string $_strategy = self::STRATEGY_SUBQUERY;
 
     /**
      * Junction table instance
-     *
-     * @var \Cake\ORM\Table
      */
     protected Table $_junctionTable;
 
     /**
      * Junction table name
-     *
-     * @var string
      */
     protected string $_junctionTableName;
 
     /**
      * The name of the hasMany association from the target table
      * to the junction table
-     *
-     * @var string
      */
     protected string $_junctionAssociationName;
 
     /**
      * The name of the property to be set containing data from the junction table
      * once a record from the target table is hydrated
-     *
-     * @var string
      */
     protected string $_junctionProperty = '_joinData';
 
     /**
      * Saving strategy to be used by this association
-     *
-     * @var string
      */
     protected string $_saveStrategy = self::SAVE_REPLACE;
 
@@ -117,8 +103,6 @@ class BelongsToMany extends Association
 
     /**
      * The table instance for the junction relation.
-     *
-     * @var \Cake\ORM\Table|string|null
      */
     protected Table|string|null $_through = null;
 
@@ -137,22 +121,16 @@ class BelongsToMany extends Association
      * on the source table is deleted.
      *
      * Defaults to true for backwards compatibility.
-     *
-     * @var bool
      */
     protected bool $_dependent = true;
 
     /**
      * Filtered conditions that reference the target table.
-     *
-     * @var array|null
      */
     protected ?array $_targetConditions = null;
 
     /**
      * Filtered conditions that reference the junction table.
-     *
-     * @var array|null
      */
     protected ?array $_junctionConditions = null;
 

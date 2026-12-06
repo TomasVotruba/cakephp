@@ -43,22 +43,16 @@ class CommandRunner implements EventDispatcherInterface
 
     /**
      * The application console commands are being run for.
-     *
-     * @var \Cake\Core\ConsoleApplicationInterface
      */
     protected ConsoleApplicationInterface $app;
 
     /**
      * The application console commands are being run for.
-     *
-     * @var \Cake\Console\CommandFactoryInterface|null
      */
     protected ?CommandFactoryInterface $factory = null;
 
     /**
      * The root command name. Defaults to `cake`.
-     *
-     * @var string
      */
     protected string $root;
 

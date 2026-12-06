@@ -46,8 +46,6 @@ class YearWidget extends BasicWidget
 
     /**
      * Select box widget.
-     *
-     * @var \Cake\View\Widget\SelectBoxWidget
      */
     protected SelectBoxWidget $_select;
 

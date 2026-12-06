@@ -18,22 +18,16 @@ class EventFiredWith extends Constraint
 {
     /**
      * Array of fired events
-     *
-     * @var \Cake\Event\EventManager
      */
     protected EventManager $_eventManager;
 
     /**
      * Event data key
-     *
-     * @var string
      */
     protected string $_dataKey;
 
     /**
      * Event data value
-     *
-     * @var mixed
      */
     protected mixed $_dataValue;
 

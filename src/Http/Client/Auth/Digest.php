@@ -59,29 +59,21 @@ class Digest
     ];
     /**
      * Instance of Cake\Http\Client
-     *
-     * @var \Cake\Http\Client
      */
     protected Client $_client;
 
     /**
      * Algorithm
-     *
-     * @var string
      */
     protected string $algorithm;
 
     /**
      * Hash type
-     *
-     * @var string
      */
     protected string $hashType;
 
     /**
      * Is Sess algorithm
-     *
-     * @var bool
      */
     protected bool $isSessAlgorithm = false;
 

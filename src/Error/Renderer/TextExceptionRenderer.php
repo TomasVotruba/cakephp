@@ -27,9 +27,6 @@ use Throwable;
  */
 class TextExceptionRenderer implements ExceptionRendererInterface
 {
-    /**
-     * @var \Throwable
-     */
     protected Throwable $error;
 
     /**

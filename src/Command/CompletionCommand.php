@@ -30,9 +30,6 @@ use ReflectionClass;
  */
 class CompletionCommand extends Command implements CommandCollectionAwareInterface
 {
-    /**
-     * @var \Cake\Console\CommandCollection
-     */
     protected CommandCollection $commands;
 
     /**

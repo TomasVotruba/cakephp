@@ -37,8 +37,6 @@ class MiddlewareQueue implements Countable, SeekableIterator
 {
     /**
      * Internal position for iterator.
-     *
-     * @var int
      */
     protected int $position = 0;
 
@@ -49,9 +47,6 @@ class MiddlewareQueue implements Countable, SeekableIterator
      */
     protected array $queue = [];
 
-    /**
-     * @var \Cake\Core\ContainerInterface|null
-     */
     protected ?ContainerInterface $container;
 
     /**

@@ -42,22 +42,16 @@ class WidgetLocator
 {
     /**
      * Array of widgets + widget configuration.
-     *
-     * @var array
      */
     protected array $_widgets = [];
 
     /**
      * Templates to use.
-     *
-     * @var \Cake\View\StringTemplate
      */
     protected StringTemplate $_templates;
 
     /**
      * View instance.
-     *
-     * @var \Cake\View\View
      */
     protected View $_view;
 

@@ -40,8 +40,6 @@ class BehaviorRegistry extends ObjectRegistry implements EventDispatcherInterfac
 
     /**
      * The table using this registry.
-     *
-     * @var \Cake\ORM\Table
      */
     protected Table $_table;
 
@@ -332,7 +330,6 @@ class BehaviorRegistry extends ObjectRegistry implements EventDispatcherInterfac
 
         if ($this->hasFinder($type)) {
             [$behavior, $callMethod] = $this->_finderMap[$type];
-            /** @var \Closure $callable */
             $callable = $this->_loaded[$behavior]->$callMethod(...);
 
             return $this->_table->invokeFinder($callable, $query, $args);

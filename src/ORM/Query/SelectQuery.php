@@ -75,23 +75,17 @@ class SelectQuery extends DbSelectQuery implements JsonSerializable, QueryInterf
     /**
      * Whether the user select any fields before being executed, this is used
      * to determined if any fields should be automatically be selected.
-     *
-     * @var bool|null
      */
     protected ?bool $_hasFields = null;
 
     /**
      * Tracks whether the original query should include
      * fields from the top level table.
-     *
-     * @var bool|null
      */
     protected ?bool $_autoFields = null;
 
     /**
      * Whether to hydrate results into entity objects
-     *
-     * @var bool
      */
     protected bool $_hydrate = true;
 
@@ -104,38 +98,28 @@ class SelectQuery extends DbSelectQuery implements JsonSerializable, QueryInterf
 
     /**
      * Whether aliases are generated for fields.
-     *
-     * @var bool
      */
     protected bool $aliasingEnabled = true;
 
     /**
      * A callback used to calculate the total amount of
      * records this query will match when not using `limit`
-     *
-     * @var \Closure|null
      */
     protected ?Closure $_counter = null;
 
     /**
      * Instance of a class responsible for storing association containments and
      * for eager loading them when this query is executed
-     *
-     * @var \Cake\ORM\EagerLoader|null
      */
     protected ?EagerLoader $_eagerLoader = null;
 
     /**
      * Whether the query is standalone or the product of an eager load operation.
-     *
-     * @var bool
      */
     protected bool $_eagerLoaded = false;
 
     /**
      * True if the beforeFind event has already been triggered for this query
-     *
-     * @var bool
      */
     protected bool $_beforeFindFired = false;
 
@@ -143,8 +127,6 @@ class SelectQuery extends DbSelectQuery implements JsonSerializable, QueryInterf
      * The COUNT(*) for the query.
      *
      * When set, count query execution will be bypassed.
-     *
-     * @var int|null
      */
     protected ?int $_resultsCount = null;
 
@@ -160,7 +142,6 @@ class SelectQuery extends DbSelectQuery implements JsonSerializable, QueryInterf
      *
      * When set, SelectQuery execution will be bypassed.
      *
-     * @var iterable|null
      * @see \Cake\ORM\Query\SelectQuery::setResult()
      */
     protected ?iterable $_results = null;
@@ -168,8 +149,6 @@ class SelectQuery extends DbSelectQuery implements JsonSerializable, QueryInterf
     /**
      * List of map-reduce routines that should be applied over the query
      * result
-     *
-     * @var array
      */
     protected array $_mapReduce = [];
 
@@ -183,16 +162,12 @@ class SelectQuery extends DbSelectQuery implements JsonSerializable, QueryInterf
 
     /**
      * A query cacher instance if this query has caching enabled.
-     *
-     * @var \Cake\Datasource\QueryCacher|null
      */
     protected ?QueryCacher $_cache = null;
 
     /**
      * Holds any custom options passed using applyOptions that could not be processed
      * by any method in this class.
-     *
-     * @var array
      */
     protected array $_options = [];
 

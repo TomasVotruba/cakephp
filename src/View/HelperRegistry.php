@@ -34,8 +34,6 @@ class HelperRegistry extends ObjectRegistry implements EventDispatcherInterface
 
     /**
      * View object to use when making helpers.
-     *
-     * @var \Cake\View\View
      */
     protected View $_View;
 

@@ -26,8 +26,6 @@ class PersistenceFailedException extends CakeException
 {
     /**
      * The entity on which the persistence operation failed
-     *
-     * @var \Cake\Datasource\EntityInterface
      */
     protected EntityInterface $_entity;
 

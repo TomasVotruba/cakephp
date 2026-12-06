@@ -46,8 +46,6 @@ class FileEngine extends CacheEngine
 {
     /**
      * Instance of SplFileObject class
-     *
-     * @var \SplFileObject
      */
     protected SplFileObject $_File;
 
@@ -80,8 +78,6 @@ class FileEngine extends CacheEngine
 
     /**
      * True unless FileEngine::__active(); fails
-     *
-     * @var bool
      */
     protected bool $_init = true;
 

@@ -35,9 +35,6 @@ class Server implements EventDispatcherInterface
 {
     use EventDispatcherTrait;
 
-    /**
-     * @var \Cake\Core\HttpApplicationInterface
-     */
     protected HttpApplicationInterface $app;
 
     /**

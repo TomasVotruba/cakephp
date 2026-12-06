@@ -36,8 +36,6 @@ class ExistsIn
 
     /**
      * The repository where the field will be looked for
-     *
-     * @var \Cake\ORM\Table|\Cake\ORM\Association|string
      */
     protected Table|Association|string $_repository;
 

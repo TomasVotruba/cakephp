@@ -72,8 +72,6 @@ abstract class BaseApplication implements
 
     /**
      * Plugin Collection
-     *
-     * @var \Cake\Core\PluginCollection
      */
     protected PluginCollection $plugins;
 
@@ -86,8 +84,6 @@ abstract class BaseApplication implements
 
     /**
      * Container
-     *
-     * @var \Cake\Core\ContainerInterface|null
      */
     protected ?ContainerInterface $container = null;
 

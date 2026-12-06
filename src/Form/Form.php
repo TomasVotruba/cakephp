@@ -75,22 +75,16 @@ class Form implements EventListenerInterface, EventDispatcherInterface, Validato
 
     /**
      * The schema used by this form.
-     *
-     * @var \Cake\Form\Schema|null
      */
     protected ?Schema $_schema = null;
 
     /**
      * The errors if any
-     *
-     * @var array
      */
     protected array $_errors = [];
 
     /**
      * Form's data.
-     *
-     * @var array
      */
     protected array $_data = [];
 

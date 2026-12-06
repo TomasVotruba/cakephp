@@ -31,8 +31,6 @@ class HelperRegistry extends ObjectRegistry
 {
     /**
      * IO instance.
-     *
-     * @var \Cake\Console\ConsoleIo
      */
     protected ConsoleIo $_io;
 

@@ -34,22 +34,16 @@ class CorsBuilder
 {
     /**
      * The response object this builder is attached to.
-     *
-     * @var \Psr\Http\Message\ResponseInterface
      */
     protected ResponseInterface $_response;
 
     /**
      * The request's Origin header value
-     *
-     * @var string
      */
     protected string $_origin;
 
     /**
      * Whether the request was over SSL.
-     *
-     * @var bool
      */
     protected bool $_isSsl;
 

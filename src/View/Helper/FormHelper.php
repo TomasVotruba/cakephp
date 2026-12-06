@@ -216,37 +216,27 @@ class FormHelper extends Helper
 
     /**
      * Defines the type of form being created. Set by FormHelper::create().
-     *
-     * @var string|null
      */
     protected ?string $requestType = null;
 
     /**
      * Locator for input widgets.
-     *
-     * @var \Cake\View\Widget\WidgetLocator
      */
     protected WidgetLocator $_locator;
 
     /**
      * Context for the current form.
-     *
-     * @var \Cake\View\Form\ContextInterface|null
      */
     protected ?ContextInterface $_context = null;
 
     /**
      * Context factory.
-     *
-     * @var \Cake\View\Form\ContextFactory|null
      */
     protected ?ContextFactory $_contextFactory = null;
 
     /**
      * The action attribute value of the last created form.
      * Used to make form/request specific hashes for form tampering protection.
-     *
-     * @var string
      */
     protected string $_lastAction = '';
 
@@ -278,8 +268,6 @@ class FormHelper extends Helper
 
     /**
      * Form protector
-     *
-     * @var \Cake\Form\FormProtector|null
      */
     protected ?FormProtector $formProtector = null;
 

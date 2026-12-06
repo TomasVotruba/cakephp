@@ -38,30 +38,22 @@ class ValuesExpression implements ExpressionInterface
 
     /**
      * Array of values to insert.
-     *
-     * @var array
      */
     protected array $_values = [];
 
     /**
      * List of columns to ensure are part of the insert.
-     *
-     * @var array
      */
     protected array $_columns = [];
 
     /**
      * The Query object to use as a values expression
-     *
-     * @var \Cake\Database\Query|null
      */
     protected ?Query $_query = null;
 
     /**
      * Whether values have been casted to expressions
      * already.
-     *
-     * @var bool
      */
     protected bool $_castedExpressions = false;
 

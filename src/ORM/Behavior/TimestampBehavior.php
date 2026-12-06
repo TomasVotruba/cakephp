@@ -62,8 +62,6 @@ class TimestampBehavior extends Behavior
 
     /**
      * Current timestamp
-     *
-     * @var \Cake\I18n\DateTime|null
      */
     protected ?DateTime $_ts = null;
 

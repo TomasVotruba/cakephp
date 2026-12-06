@@ -25,22 +25,16 @@ class CachedCollection implements CollectionInterface
 {
     /**
      * Cacher instance.
-     *
-     * @var \Psr\SimpleCache\CacheInterface
      */
     protected CacheInterface $cacher;
 
     /**
      * The decorated schema collection
-     *
-     * @var \Cake\Database\Schema\CollectionInterface
      */
     protected CollectionInterface $collection;
 
     /**
      * The cache key prefix
-     *
-     * @var string
      */
     protected string $prefix;
 

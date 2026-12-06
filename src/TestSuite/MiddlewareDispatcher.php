@@ -36,8 +36,6 @@ class MiddlewareDispatcher
 {
     /**
      * The application that is being dispatched.
-     *
-     * @var \Cake\Core\HttpApplicationInterface
      */
     protected HttpApplicationInterface $app;
 

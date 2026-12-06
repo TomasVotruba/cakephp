@@ -30,15 +30,11 @@ class DatabaseSession extends AbstractSession
 
     /**
      * Reference to the table handling the session data
-     *
-     * @var \Cake\ORM\Table
      */
     protected Table $_table;
 
     /**
      * Number of seconds to mark the session as expired
-     *
-     * @var int
      */
     protected int $_timeout;
 

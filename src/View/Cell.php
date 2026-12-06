@@ -52,8 +52,6 @@ abstract class Cell implements EventDispatcherInterface, Stringable
     /**
      * Instance of the View created during rendering. Won't be set until after
      * Cell::__toString()/render() is called.
-     *
-     * @var \Cake\View\View
      */
     protected View $View;
 
@@ -61,36 +59,26 @@ abstract class Cell implements EventDispatcherInterface, Stringable
      * An instance of a Cake\Http\ServerRequest object that contains information about the current request.
      * This object contains all the information about a request and several methods for reading
      * additional information about the request.
-     *
-     * @var \Cake\Http\ServerRequest
      */
     protected ServerRequest $request;
 
     /**
      * An instance of a Response object that contains information about the impending response
-     *
-     * @var \Cake\Http\Response
      */
     protected Response $response;
 
     /**
      * The cell's action to invoke.
-     *
-     * @var string
      */
     protected string $action;
 
     /**
      * Arguments to pass to cell's action.
-     *
-     * @var array
      */
     protected array $args = [];
 
     /**
      * The plugin name this cell belongs to.
-     *
-     * @var string|null
      */
     protected ?string $plugin = null;
 
@@ -105,8 +93,6 @@ abstract class Cell implements EventDispatcherInterface, Stringable
 
     /**
      * Caching setup.
-     *
-     * @var array|bool
      */
     protected array|bool $_cache = false;
 

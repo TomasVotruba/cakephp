@@ -27,9 +27,6 @@ use function Cake\Core\deprecationWarning;
  */
 class WindowExpression implements ExpressionInterface, WindowInterface
 {
-    /**
-     * @var \Cake\Database\Expression\IdentifierExpression
-     */
     protected IdentifierExpression $name;
 
     /**
@@ -37,19 +34,10 @@ class WindowExpression implements ExpressionInterface, WindowInterface
      */
     protected array $partitions = [];
 
-    /**
-     * @var \Cake\Database\Expression\OrderByExpression|null
-     */
     protected ?OrderByExpression $order = null;
 
-    /**
-     * @var array|null
-     */
     protected ?array $frame = null;
 
-    /**
-     * @var string|null
-     */
     protected ?string $exclusion = null;
 
     /**

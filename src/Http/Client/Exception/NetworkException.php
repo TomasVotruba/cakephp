@@ -29,9 +29,6 @@ use Throwable;
  */
 class NetworkException extends RuntimeException implements NetworkExceptionInterface
 {
-    /**
-     * @var \Psr\Http\Message\RequestInterface
-     */
     protected RequestInterface $request;
 
     /**

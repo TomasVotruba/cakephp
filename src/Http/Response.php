@@ -134,15 +134,11 @@ class Response implements ResponseInterface, Stringable
 
     /**
      * Status code to send to the client
-     *
-     * @var int
      */
     protected int $_status = 200;
 
     /**
      * File object for file to be read out as response
-     *
-     * @var \SplFileInfo|null
      */
     protected ?SplFileInfo $_file = null;
 
@@ -155,8 +151,6 @@ class Response implements ResponseInterface, Stringable
 
     /**
      * The charset the response body is encoded with
-     *
-     * @var string
      */
     protected string $_charset = 'UTF-8';
 
@@ -170,29 +164,21 @@ class Response implements ResponseInterface, Stringable
 
     /**
      * Collection of cookies to send to the client
-     *
-     * @var \Cake\Http\Cookie\CookieCollection
      */
     protected CookieCollection $_cookies;
 
     /**
      * Collection of hypermedia links (PSR-13).
-     *
-     * @var \Psr\Link\EvolvableLinkProviderInterface
      */
     protected EvolvableLinkProviderInterface $links;
 
     /**
      * Reason Phrase
-     *
-     * @var string
      */
     protected string $_reasonPhrase = 'OK';
 
     /**
      * Stream mode options.
-     *
-     * @var string
      */
     protected string $_streamMode = 'wb+';
 

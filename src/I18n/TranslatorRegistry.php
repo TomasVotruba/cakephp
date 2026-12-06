@@ -65,29 +65,21 @@ class TranslatorRegistry
      * A string is applied as-is. A Closure is invoked on every get() call and
      * must return a string. An empty result disables prefixing and restores
      * the legacy cache key format.
-     *
-     * @var \Closure|string
      */
     protected Closure|string $cacheKeyPrefix = '';
 
     /**
      * The current locale code.
-     *
-     * @var string
      */
     protected string $locale;
 
     /**
      * A package locator.
-     *
-     * @var \Cake\I18n\PackageLocator
      */
     protected PackageLocator $packages;
 
     /**
      * A formatter locator.
-     *
-     * @var \Cake\I18n\FormatterLocator
      */
     protected FormatterLocator $formatters;
 
@@ -104,15 +96,11 @@ class TranslatorRegistry
     /**
      * The name of the default formatter to use for newly created
      * translators from the fallback loader
-     *
-     * @var string
      */
     protected string $_defaultFormatter = 'default';
 
     /**
      * Use fallback-domain for translation loaders.
-     *
-     * @var bool
      */
     protected bool $_useFallback = true;
 

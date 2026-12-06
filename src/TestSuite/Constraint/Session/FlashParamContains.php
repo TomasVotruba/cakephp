@@ -27,29 +27,14 @@ use PHPUnit\Framework\Constraint\Constraint;
  */
 class FlashParamContains extends Constraint
 {
-    /**
-     * @var \Cake\Http\Session
-     */
     protected Session $session;
 
-    /**
-     * @var string
-     */
     protected string $key;
 
-    /**
-     * @var string
-     */
     protected string $param;
 
-    /**
-     * @var int|null
-     */
     protected ?int $at = null;
 
-    /**
-     * @var bool
-     */
     protected bool $ignoreCase;
 
     /**

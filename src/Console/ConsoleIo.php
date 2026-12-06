@@ -54,57 +54,40 @@ class ConsoleIo
 
     /**
      * The output stream
-     *
-     * @var \Cake\Console\ConsoleOutput
      */
     protected ConsoleOutput $_out;
 
     /**
      * The error stream
-     *
-     * @var \Cake\Console\ConsoleOutput
      */
     protected ConsoleOutput $_err;
 
     /**
      * The input stream
-     *
-     * @var \Cake\Console\ConsoleInput
      */
     protected ConsoleInput $_in;
 
     /**
      * The helper registry.
-     *
-     * @var \Cake\Console\HelperRegistry
      */
     protected HelperRegistry $_helpers;
 
     /**
      * The current output level.
-     *
-     * @var int
      */
     protected int $_level = self::NORMAL;
 
     /**
      * The number of bytes last written to the output stream
      * used when overwriting the previous message.
-     *
-     * @var int
      */
     protected int $_lastWritten = 0;
 
     /**
      * Whether files should be overwritten
-     *
-     * @var bool
      */
     protected bool $forceOverwrite = false;
 
-    /**
-     * @var bool
-     */
     protected bool $interactive = true;
 
     /**

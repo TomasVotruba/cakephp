@@ -125,15 +125,11 @@ class Log
 
     /**
      * Internal flag for tracking whether configuration has been changed.
-     *
-     * @var bool
      */
     protected static bool $_dirtyConfig = false;
 
     /**
      * LogEngineRegistry class
-     *
-     * @var \Cake\Log\LogEngineRegistry
      */
     protected static LogEngineRegistry $_registry;
 

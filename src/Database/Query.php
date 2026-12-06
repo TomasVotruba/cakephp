@@ -76,22 +76,16 @@ abstract class Query implements ExpressionInterface, Stringable
 
     /**
      * Connection instance to be used to execute this query.
-     *
-     * @var \Cake\Database\Connection
      */
     protected Connection $_connection;
 
     /**
      * Connection role ('read' or 'write')
-     *
-     * @var string
      */
     protected string $connectionRole = Connection::ROLE_WRITE;
 
     /**
      * Type of this query (select, insert, update, delete).
-     *
-     * @var string
      */
     protected string $_type;
 
@@ -131,28 +125,19 @@ abstract class Query implements ExpressionInterface, Stringable
      * Indicates whether internal state of this query was changed, this is used to
      * discard internal cached objects such as the transformed query or the reference
      * to the executed statement.
-     *
-     * @var bool
      */
     protected bool $_dirty = false;
 
-    /**
-     * @var \Cake\Database\StatementInterface|null
-     */
     protected ?StatementInterface $_statement = null;
 
     /**
      * The object responsible for generating query placeholders and temporarily store values
      * associated to each of those.
-     *
-     * @var \Cake\Database\ValueBinder|null
      */
     protected ?ValueBinder $_valueBinder = null;
 
     /**
      * Instance of functions builder object used for generating arbitrary SQL functions.
-     *
-     * @var \Cake\Database\FunctionsBuilder|null
      */
     protected ?FunctionsBuilder $_functionsBuilder = null;
 

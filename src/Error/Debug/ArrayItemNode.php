@@ -21,14 +21,8 @@ namespace Cake\Error\Debug;
  */
 class ArrayItemNode implements NodeInterface
 {
-    /**
-     * @var \Cake\Error\Debug\NodeInterface
-     */
     private NodeInterface $key;
 
-    /**
-     * @var \Cake\Error\Debug\NodeInterface
-     */
     private NodeInterface $value;
 
     /**

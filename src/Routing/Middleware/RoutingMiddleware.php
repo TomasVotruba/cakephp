@@ -46,8 +46,6 @@ class RoutingMiddleware implements MiddlewareInterface
 
     /**
      * The application that will have its routing hook invoked.
-     *
-     * @var \Cake\Routing\RoutingApplicationInterface
      */
     protected RoutingApplicationInterface $app;
 

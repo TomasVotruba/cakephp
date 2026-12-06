@@ -30,29 +30,21 @@ class Translator
 
     /**
      * A fallback translator.
-     *
-     * @var \Cake\I18n\Translator|null
      */
     protected ?Translator $fallback = null;
 
     /**
      * The formatter to use when translating messages.
-     *
-     * @var \Cake\I18n\FormatterInterface
      */
     protected FormatterInterface $formatter;
 
     /**
      * The locale being used for translations.
-     *
-     * @var string
      */
     protected string $locale;
 
     /**
      * The Package containing keys and translations.
-     *
-     * @var \Cake\I18n\Package
      */
     protected Package $package;
 

@@ -30,15 +30,11 @@ class Collection implements CollectionInterface
 {
     /**
      * Connection object
-     *
-     * @var \Cake\Database\Connection
      */
     protected Connection $_connection;
 
     /**
      * Schema dialect instance.
-     *
-     * @var \Cake\Database\Schema\SchemaDialect|null
      */
     protected ?SchemaDialect $_dialect = null;
 

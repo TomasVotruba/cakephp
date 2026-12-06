@@ -30,15 +30,11 @@ class LabelWidget implements WidgetInterface
 {
     /**
      * Templates
-     *
-     * @var \Cake\View\StringTemplate
      */
     protected StringTemplate $_templates;
 
     /**
      * The template to use.
-     *
-     * @var string
      */
     protected string $_labelTemplate = 'label';
 

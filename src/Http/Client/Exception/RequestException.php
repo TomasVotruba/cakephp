@@ -30,9 +30,6 @@ use Throwable;
  */
 class RequestException extends RuntimeException implements RequestExceptionInterface
 {
-    /**
-     * @var \Psr\Http\Message\RequestInterface
-     */
     protected RequestInterface $request;
 
     /**
