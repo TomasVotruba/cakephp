@@ -1069,7 +1069,7 @@ abstract class TestCase extends BaseTestCase
         $options += ['alias' => $baseClass, 'connection' => $connection];
         $options += $locator->getConfig($alias);
         $reflection = new ReflectionClass($className);
-        $classMethods = array_map(function (ReflectionMethod $method) {
+        $classMethods = array_map(function (ReflectionMethod $method): string {
             return $method->name;
         }, $reflection->getMethods());
 
